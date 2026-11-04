@@ -1,5 +1,5 @@
 {
-  "name": "Freifunk Hilden",
+  "name": "Neanderfunk",
   "url": "https://www.neanderfunk.de/",
   "location": {
     "city": "Hilden",
@@ -23,15 +23,8 @@
       "Social Community Building",
       "Free internet access"
     ],
-    "lastchange": "2018-02-13T22:10:31.967Z"
+    "lastchange": "2026-11-04T12:00:00+01:00"
   },
-  "nodeMaps": [
-    {
-      "url": "https://nef04hld.karte.neanderfunk.de/data/nodelist.json",
-      "interval": "1",
-      "technicalType": "nodelist"
-    }    
-  ],
   "socialprojects": {
     "contact": "kontakt@neanderfunk.de"
   },

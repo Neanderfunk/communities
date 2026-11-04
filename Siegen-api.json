@@ -1,11 +1,11 @@
 {
-  "name": "Freifunk Siegen",
+  "name": "Neanderfunk",
   "url": "https://www.neanderfunk.de/",
   "location": {
     "city": "Siegen",
     "country": "DE",
     "geoCode": {
-      "lat": 50.87440,
+      "lat": 50.8744,
       "lon": 8.02604
     }
   },
@@ -23,15 +23,8 @@
       "Social Community Building",
       "Free internet access"
     ],
-    "lastchange": "2018-01-23T22:11:49.858Z"
+    "lastchange": "2026-11-04T12:00:00+01:00"
   },
-  "nodeMaps": [
-    {
-      "url": "https://nef40sim.karte.neanderfunk.de/data/nodelist.json",
-      "interval": "1",
-      "technicalType": "nodelist"
-    }  
-  ],
   "socialprojects": {
     "contact": "kontakt@neanderfunk.de"
   },

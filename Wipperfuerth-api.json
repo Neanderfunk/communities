@@ -1,5 +1,5 @@
 {
-  "name": "Freifunk Wipperfürth",
+  "name": "Neanderfunk",
   "url": "https://www.neanderfunk.de",
   "location": {
     "city": "Wipperfürth",
@@ -21,15 +21,8 @@
       "Social Community Building",
       "Free internet access"
     ],
-    "lastchange": "2024-11-20T22:07:51.476Z"
+    "lastchange": "2026-11-04T12:00:00+01:00"
   },
-  "nodeMaps": [
-    {
-      "url": "https://wip17.karte.neanderfunk.de/data/nodelist.json",
-      "interval": "1",
-      "technicalType": "nodelist"
-    }
-  ],
   "techDetails": {
     "firmware": {
       "url": "http://routersoftware.ffnef.de"

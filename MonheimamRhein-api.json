@@ -1,5 +1,5 @@
 {
-  "name": "Freifunk Monheim",
+  "name": "Neanderfunk",
   "url": "https://www.neanderfunk.de",
   "location": {
     "city": "Monheim am Rhein",
@@ -22,15 +22,8 @@
       "Social Community Building",
       "Free internet access"
     ],
-    "lastchange": "2018-02-13T22:07:51.476Z"
+    "lastchange": "2026-11-04T12:00:00+01:00"
   },
-  "nodeMaps": [
-    {
-      "url": "https://nef05mon.karte.neanderfunk.de/data/nodelist.json",
-      "interval": "1",
-      "technicalType": "nodelist"
-    }
-  ],
   "techDetails": {
     "firmware": {
       "url": "http://routersoftware.ffnef.de"

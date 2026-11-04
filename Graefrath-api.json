@@ -1,5 +1,5 @@
 {
-  "name": "Freifunk Gräfrath/Rheinland/LVR-HPH",
+  "name": "Neanderfunk",
   "url": "https://www.neanderfunk.de/",
   "location": {
     "city": "Gräfrath",
@@ -23,44 +23,8 @@
       "Social Community Building",
       "Free internet access"
     ],
-    "lastchange": "2020-08-17T21:52:45.001Z"
+    "lastchange": "2026-11-04T12:00:00+01:00"
   },
-  "nodeMaps": [
-    {
-      "url": "https://nef11lvr.karte.neanderfunk.de/data/nodelist.json",
-      "technicalType": "nodelist"
-    },
-    {
-      "url": "https://nef31lvrno.karte.neanderfunk.de/data/nodelist.json",
-      "interval": "1",
-      "technicalType": "nodelist"
-    },
-    {
-      "url": "https://nef32lvrnw.karte.neanderfunk.de/data/nodelist.json",
-      "interval": "1",
-      "technicalType": "nodelist"
-    },
-    {
-      "url": "https://nef33lvrmo.karte.neanderfunk.de/data/nodelist.json",
-      "interval": "1",
-      "technicalType": "nodelist"
-    },
-    {
-      "url": "https://nef34lvrmw.karte.neanderfunk.de/data/nodelist.json",
-      "interval": "1",
-      "technicalType": "nodelist"
-    },
-    {
-      "url": "https://nef35lvrso.karte.neanderfunk.de/data/nodelist.json",
-      "interval": "1",
-      "technicalType": "nodelist"
-    },
-    {
-      "url": "https://nef36lvrsw.karte.neanderfunk.de/data/nodelist.json",
-      "interval": "1",
-      "technicalType": "nodelist"
-    }
-  ],
   "socialprojects": {
     "number": 1,
     "contact": "kontakt@neanderfunk.de"
