@@ -23,7 +23,7 @@
       "Social Community Building",
       "Free internet access"
     ],
-    "lastchange": "2026-11-04T12:00:00+01:00"
+    "lastchange": "2026-11-04T21:57:17+01:00"
   },
   "feeds": [
     {
@@ -41,12 +41,12 @@
   ],
   "nodeMaps": [
     {
-      "url": "https://map.ffnef.de/",
+      "url": "https://karte.neanderfunk.de/",
       "technicalType": "meshviewer",
       "mapType": "geographical"
     },
     {
-      "url": "https://map.ffnef.de/data/nodelist.json",
+      "url": "https://karte.neanderfunk.de/data/nodelist.json",
       "interval": "5",
       "technicalType": "nodelist"
     }
