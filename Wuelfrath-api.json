@@ -41,7 +41,7 @@
       "Free internet access",
       "Local services and content"
     ],
-    "lastchange": "2026-12-09T08:12:54+01:00",
+    "lastchange": "2026-12-09T08:14:29+01:00",
     "message": "Freies WLAN ohne Anmeldung, ohne Werbung, ehrenamtlich betrieben."
   },
   "socialprojects": {
@@ -258,6 +258,11 @@
       "description": "Fireshonks: Jahresendveranstaltung mit Bühne und Stream aus dem WIR-Haus"
     },
     {
+      "timestamp": "2024-02-23",
+      "category": "outreach",
+      "description": "Hack im Pott des Chaospott erstmals zu Gast im WIR-Haus, mit Freifunk für die Gäste"
+    },
+    {
       "timestamp": "2024-10-03",
       "category": "outreach",
       "description": "Maustag im WIR-Haus: der Lötbausatz \"Elefant\" wird hundertfach gelötet",
@@ -266,7 +271,7 @@
     {
       "timestamp": "2025-02-28",
       "category": "outreach",
-      "description": "Hack im Pott des Chaospott zu Gast im WIR-Haus, mit SMD-Lötworkshop"
+      "description": "Hack im Pott des Chaospott wieder im WIR-Haus, mit SMD-Lötworkshop"
     },
     {
       "timestamp": "2026-05-31",
