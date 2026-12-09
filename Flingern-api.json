@@ -24,7 +24,7 @@
       "Free internet access",
       "Local services and content"
     ],
-    "lastchange": "2026-12-09T01:55:12+01:00",
+    "lastchange": "2026-12-09T01:56:54+01:00",
     "message": "Freies WLAN ohne Anmeldung, ohne Werbung, ehrenamtlich betrieben."
   },
   "techDetails": {
@@ -190,6 +190,11 @@
       "serviceName": "OpenTrafficMap",
       "serviceDescription": "Messdaten der Car2X-Empfänger (Grafana)",
       "externalUri": "https://otm.ffnef.de/"
+    },
+    {
+      "serviceName": "IoT",
+      "serviceDescription": "IoT-Plattform (Grafana, InfluxDB, Node-RED, MQTT)",
+      "externalUri": "https://iot.ffnef.de/"
     }
   ],
   "privacy": {
