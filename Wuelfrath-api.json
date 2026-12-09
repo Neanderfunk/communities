@@ -201,7 +201,7 @@
     {
       "serviceName": "IoT",
       "serviceDescription": "IoT-Plattform (Grafana, InfluxDB, Node-RED, MQTT)",
-      "externalUri": "https://iot.ffnef.de/"
+      "externalUri": "https://grafana.iot.ffnef.de/"
     }
   ],
   "privacy": {
