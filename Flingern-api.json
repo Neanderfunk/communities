@@ -36,5 +36,55 @@
     ],
     "legals": []
   },
+  "timeline": [
+    {
+      "timestamp": "2015-01-01",
+      "category": "outreach",
+      "description": "Beginn der Arbeit in Düsseldorfer Unterkünften für Geflüchtete"
+    },
+    {
+      "timestamp": "2015-12-01",
+      "category": "milestone",
+      "description": "Düsseldorf: Ende 2015 haben drei Unterkünfte für Geflüchtete Freifunk"
+    },
+    {
+      "timestamp": "2016-10-16",
+      "category": "outreach",
+      "description": "Düsseldorf: Zeltcamp einer Notunterkunft per LTE mit Freifunk versorgt, sofort über 20 Nutzende"
+    },
+    {
+      "timestamp": "2016-12-01",
+      "category": "milestone",
+      "description": "Düsseldorf: Ende 2016 haben sieben Unterkünfte für Geflüchtete Freifunk"
+    },
+    {
+      "timestamp": "2021-01-01",
+      "category": "outreach",
+      "description": "Düsseldorf: drei weitere Unterkünfte bekommen Freifunk"
+    },
+    {
+      "timestamp": "2021-06-08",
+      "category": "outreach",
+      "description": "Der Düsseldorfer Oberbürgermeister lädt die Vereinsmitglieder ein",
+      "url": "https://neanderfunk.de/virtuelle-jhv-der-freifunker-im-kreis/"
+    },
+    {
+      "timestamp": "2023-03-11",
+      "category": "milestone",
+      "description": "Die zwölfte dauerhaft mit WLAN versorgte Unterkunft in Düsseldorf"
+    },
+    {
+      "timestamp": "2024-09-28",
+      "category": "outreach",
+      "description": "Düsseldorf: weitere Unterkunft für Geflüchtete aus der Ukraine, auf Initiative der Stadt",
+      "url": "https://nrw.social/@neanderfunk/113221033838613467"
+    },
+    {
+      "timestamp": "2025-12-06",
+      "category": "outreach",
+      "description": "Achtgeschossiges Haus mit Notschlafstelle in Düsseldorf ausgestattet, zwei Router pro Etage",
+      "url": "https://nrw.social/@neanderfunk/115695211468403701"
+    }
+  ],
   "api": "0.5.4"
 }

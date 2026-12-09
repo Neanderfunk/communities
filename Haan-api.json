@@ -41,5 +41,17 @@
     ],
     "legals": []
   },
+  "timeline": [
+    {
+      "timestamp": "2017-01-01",
+      "category": "lifecycle",
+      "description": "Haan: Ausbau beginnt mit der Stadt und der Werbegemeinschaft Gruiten"
+    },
+    {
+      "timestamp": "2022-03-01",
+      "category": "outreach",
+      "description": "Haan: Notunterkunft für Geflüchtete aus der Ukraine mit Freifunk versorgt"
+    }
+  ],
   "api": "0.5.4"
 }

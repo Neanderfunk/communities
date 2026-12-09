@@ -43,5 +43,53 @@
     ],
     "legals": []
   },
+  "timeline": [
+    {
+      "timestamp": "2016-01-01",
+      "category": "outreach",
+      "description": "Die Stadt Wülfrath fragt freies WLAN für die Unterkünfte für Geflüchtete an",
+      "url": "https://neanderfunk.de/wuelfrath/"
+    },
+    {
+      "timestamp": "2017-08-31",
+      "category": "outreach",
+      "description": "Wülfrath: alle von der Stadt ausgewählten Unterkünfte haben Freifunk",
+      "url": "https://neanderfunk.de/wuelfrath/"
+    },
+    {
+      "timestamp": "2017-11-06",
+      "category": "milestone",
+      "description": "Rund 260 Router, bis zu 750 Nutzende gleichzeitig, über 1 TB Daten am Tag"
+    },
+    {
+      "timestamp": "2022-04-15",
+      "category": "outreach",
+      "description": "DiVOC Bridging Bubbles (Easterhegg-Ersatz): Programm remote aus dem WIR-Haus",
+      "url": "https://events.ccc.de/en/2022/02/14/divoc-bb3-call-for-collaboration/"
+    },
+    {
+      "timestamp": "2022-07-15",
+      "category": "outreach",
+      "description": "Haecksen-Geekend \"too peoply out there\" mit der R3S, remote aus dem WIR-Haus",
+      "url": "https://www.haecksen.org/events/too-people-out-there-geekend-15-17-7/"
+    },
+    {
+      "timestamp": "2022-12-27",
+      "category": "outreach",
+      "description": "Fireshonks: Jahresendveranstaltung mit Bühne und Stream aus dem WIR-Haus"
+    },
+    {
+      "timestamp": "2024-10-03",
+      "category": "outreach",
+      "description": "Maustag im WIR-Haus: der Lötbausatz \"Elefant\" wird hundertfach gelötet",
+      "url": "https://nrw.social/@neanderfunk/113243084518319544"
+    },
+    {
+      "timestamp": "2026-05-31",
+      "category": "technical",
+      "description": "Car2X-Empfänger für die OpenTrafficMap am Antennenmast des WIR-Hauses",
+      "url": "https://neanderfunk.de/autos-funken-das-wir-haus-hoert-zu-wuelfrath-auf-der-opentrafficmap/"
+    }
+  ],
   "api": "0.5.4"
 }

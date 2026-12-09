@@ -41,5 +41,23 @@
     ],
     "legals": []
   },
+  "timeline": [
+    {
+      "timestamp": "2014-11-01",
+      "category": "lifecycle",
+      "description": "Erste Freifunk-Versuche in Ratingen"
+    },
+    {
+      "timestamp": "2017-08-01",
+      "category": "milestone",
+      "description": "Ratingen: 70 Router am Netz"
+    },
+    {
+      "timestamp": "2026-06-01",
+      "category": "outreach",
+      "description": "Ratingen: Unterkunft mit elf Wi-Fi-6-Routern und 60-GHz-Funkstrecke zwischen zwei Gebäuden",
+      "url": "https://nrw.social/@neanderfunk/116784169474428309"
+    }
+  ],
   "api": "0.5.4"
 }

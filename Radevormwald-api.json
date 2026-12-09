@@ -36,5 +36,13 @@
     ],
     "legals": []
   },
+  "timeline": [
+    {
+      "timestamp": "2024-12-10",
+      "category": "lifecycle",
+      "description": "Neustart in Radevormwald: Neanderfunk übernimmt Betreuung und Ausbau",
+      "url": "https://neanderfunk.de/freifunk-radevormwald-neustart-durch-neanderfunk/"
+    }
+  ],
   "api": "0.5.4"
 }

@@ -76,5 +76,99 @@
     ],
     "legals": []
   },
+  "timeline": [
+    {
+      "timestamp": "2012-12-01",
+      "category": "lifecycle",
+      "description": "Erste Ideen für Freifunk in Mettmann, 15 gespendete Router für den Erstausbau",
+      "url": "https://neanderfunk.de/mettmann/"
+    },
+    {
+      "timestamp": "2017-10-07",
+      "category": "organization",
+      "description": "Elf Freifunker*innen gründen den Förderverein Freifunk im Neanderland e.V.",
+      "url": "https://neanderfunk.de/foerderverein/"
+    },
+    {
+      "timestamp": "2017-12-27",
+      "category": "outreach",
+      "description": "Mitwirkung beim 34C3, Chaos Communication Congress in Leipzig"
+    },
+    {
+      "timestamp": "2018-03-01",
+      "category": "organization",
+      "description": "Förderverein ins Vereinsregister eingetragen"
+    },
+    {
+      "timestamp": "2018-12-27",
+      "category": "outreach",
+      "description": "Mitwirkung beim 35C3 in Leipzig"
+    },
+    {
+      "timestamp": "2019-05-31",
+      "category": "technical",
+      "description": "Firmware-Sprung von Gluon 2016.2 auf 2018.2 nach über sechs Monaten Vorbereitung",
+      "url": "https://neanderfunk.de/update-aus-dem-maschinenraum-neue-firmware-version/"
+    },
+    {
+      "timestamp": "2019-12-27",
+      "category": "outreach",
+      "description": "Mitwirkung beim 36C3 in Leipzig"
+    },
+    {
+      "timestamp": "2020-03-18",
+      "category": "outreach",
+      "description": "\"Freifunk hilft!\": Leihrouter in der Pandemie für Schüler*innen und Ältere ohne Anschluss",
+      "url": "https://neanderfunk.de/freifunk-hilft/"
+    },
+    {
+      "timestamp": "2020-08-01",
+      "category": "technical",
+      "description": "Server ziehen um, Bandbreite steigt von knapp 150 Mbit/s auf rund 2,5 Gbit/s",
+      "url": "https://neanderfunk.de/grundsanierung-im-maschinenraum-und-firmware-updates/"
+    },
+    {
+      "timestamp": "2021-06-05",
+      "category": "milestone",
+      "description": "Rund 110 TB Daten im Monat durch das Netz im Kreis Mettmann",
+      "url": "https://neanderfunk.de/virtuelle-jhv-der-freifunker-im-kreis/"
+    },
+    {
+      "timestamp": "2022-03-19",
+      "category": "technical",
+      "description": "LoRaWAN-Pegelsensoren an Düssel, Deilbach und Hardenberger Bach",
+      "url": "https://neanderfunk.de/pegelmessung-mit-lorawan/"
+    },
+    {
+      "timestamp": "2025-06-17",
+      "category": "milestone",
+      "description": "Über 1.000 aktive Router; Austauschaktion für veraltete Geräte",
+      "url": "https://neanderfunk.de/freifunk-router-austausch-aktion/"
+    },
+    {
+      "timestamp": "2026-09-15",
+      "category": "technical",
+      "description": "mitfunken.freifunk.space zeigt alle aktiven Freifunk-Communities in der Nähe",
+      "url": "https://neanderfunk.de/mitfunken-welche-freifunk-community-ist-in-deiner-naehe/"
+    },
+    {
+      "timestamp": "2026-10-28",
+      "category": "technical",
+      "description": "Gluon 2025.1 per Auto-Update auf dem Großteil der Router",
+      "url": "https://neanderfunk.de/gluon-2025-1-3-neue-firmware-fuer-freifunk-router/"
+    },
+    {
+      "timestamp": "2026-11-06",
+      "category": "technical",
+      "description": "Neue Webseite neanderfunk.de ohne fremde Server und ohne Cookie-Banner",
+      "url": "https://neanderfunk.de/in-eigener-sache-neanderfunk-de-hat-aufgeraeumt/"
+    },
+    {
+      "timestamp": "2026-11-07",
+      "category": "technical",
+      "description": "Neue Karte unter karte.neanderfunk.de; die alte Karte lief seit 2015",
+      "url": "https://nrw.social/@neanderfunk/117573189276828869"
+    }
+  ],
   "api": "0.5.4"
 }

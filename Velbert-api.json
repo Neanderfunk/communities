@@ -37,5 +37,24 @@
     "updatemode": [],
     "legals": []
   },
+  "timeline": [
+    {
+      "timestamp": "2017-11-13",
+      "category": "lifecycle",
+      "description": "Erstes Treffen des neuen Vereins im Generationentreff Velbert-Neviges",
+      "url": "https://neanderfunk.de/erstes-treffen-der-freifunker-im-neanderland/"
+    },
+    {
+      "timestamp": "2018-08-22",
+      "category": "outreach",
+      "description": "Velbert: Freifunk am ZOB über das Landesprojekt 100xWLAN, in zehn Tagen knapp 200 GB",
+      "url": "https://neanderfunk.de/freifunk-installation-am-finanzamt-zob-in-velbert/"
+    },
+    {
+      "timestamp": "2023-12-21",
+      "category": "outreach",
+      "description": "Velbert: Notunterkunft für Geflüchtete in einer Sporthalle per Richtfunk versorgt"
+    }
+  ],
   "api": "0.5.4"
 }

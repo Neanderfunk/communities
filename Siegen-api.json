@@ -41,5 +41,25 @@
     ],
     "legals": []
   },
+  "timeline": [
+    {
+      "timestamp": "2014-12-01",
+      "category": "lifecycle",
+      "description": "Freifunk im Siegerland startet: erste Router, Funkstrecke über 1.150 m",
+      "url": "https://siegerland.freifunk.net/2015/12/26/1-jahr-freifunk-im-siegerland/"
+    },
+    {
+      "timestamp": "2015-07-21",
+      "category": "outreach",
+      "description": "Siegerland: erste Unterkünfte für Geflüchtete bekommen Freifunk",
+      "url": "https://siegerland.freifunk.net/"
+    },
+    {
+      "timestamp": "2024-05-22",
+      "category": "organization",
+      "description": "Freifunk im Siegerland zieht auf die Neanderfunk-Server um, fast alles per Fernupdate",
+      "url": "https://siegerland.freifunk.net/2024/05/22/2024-05-22-abschaltung-der-alten-technik-ab-juni/"
+    }
+  ],
   "api": "0.5.4"
 }

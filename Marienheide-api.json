@@ -36,5 +36,13 @@
     ],
     "legals": []
   },
+  "timeline": [
+    {
+      "timestamp": "2019-01-01",
+      "category": "organization",
+      "description": "Neanderfunk übernimmt Betreuung und Ausbau in Marienheide, Gummersbach und Wipperfürth",
+      "url": "https://neanderfunk.de/freifunk-in-marienheide-gummersbach-und-wipperfuerth-neanderfunk-fuehrt-fort/"
+    }
+  ],
   "api": "0.5.4"
 }

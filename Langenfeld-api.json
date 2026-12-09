@@ -41,5 +41,13 @@
     ],
     "legals": []
   },
+  "timeline": [
+    {
+      "timestamp": "2017-11-01",
+      "category": "outreach",
+      "description": "Langenfeld: erste Wohnstätte mit offenem Freifunk-WLAN",
+      "url": "https://neanderfunk.de/freies-wlan-in-langenfeld/"
+    }
+  ],
   "api": "0.5.4"
 }

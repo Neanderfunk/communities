@@ -43,5 +43,13 @@
     ],
     "legals": []
   },
+  "timeline": [
+    {
+      "timestamp": "2025-03-14",
+      "category": "outreach",
+      "description": "Neuer Hotspot am denkmalgeschützten Gräfrather Markt offiziell eingeweiht",
+      "url": "https://neanderfunk.de/neuer-wlan-hotspot-in-graefrath-erweitert-solingens-digitales-netzwerk/"
+    }
+  ],
   "api": "0.5.4"
 }

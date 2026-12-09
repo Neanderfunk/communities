@@ -41,5 +41,12 @@
     ],
     "legals": []
   },
+  "timeline": [
+    {
+      "timestamp": "2016-01-01",
+      "category": "lifecycle",
+      "description": "Erkrath: Idee für freies WLAN in der Einkaufsstraße von Alt-Erkrath"
+    }
+  ],
   "api": "0.5.4"
 }

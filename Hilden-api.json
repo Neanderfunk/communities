@@ -41,5 +41,12 @@
     ],
     "legals": []
   },
+  "timeline": [
+    {
+      "timestamp": "2015-01-01",
+      "category": "lifecycle",
+      "description": "Hilden: erste Router, erste Standorte in der Mittelstraße und in einer Unterkunft"
+    }
+  ],
   "api": "0.5.4"
 }

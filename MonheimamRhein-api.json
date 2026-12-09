@@ -37,5 +37,19 @@
     ],
     "legals": []
   },
+  "timeline": [
+    {
+      "timestamp": "2020-12-27",
+      "category": "outreach",
+      "description": "rC3: Remote Rhein Ruhr Stage (r3s.nrw) sendet aus der VHS Monheim",
+      "url": "https://c3voc.de/wiki/events:rc3:standorte:rhein-ruhr"
+    },
+    {
+      "timestamp": "2021-12-27",
+      "category": "outreach",
+      "description": "rC3 NOWHERE: r3s.nrw-Bühne wieder aus Monheim",
+      "url": "https://pretalx.c3voc.de/rc3-2021-r3s/"
+    }
+  ],
   "api": "0.5.4"
 }

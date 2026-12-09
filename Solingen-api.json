@@ -40,5 +40,13 @@
     ],
     "legals": []
   },
+  "timeline": [
+    {
+      "timestamp": "2024-04-01",
+      "category": "organization",
+      "description": "Solingen: Kooperation mit der Stadt, Neanderfunk betreut das Freifunk-Netz",
+      "url": "https://neanderfunk.de/neuer-schwung-fuer-solingens-freifunk-netz-betreuung-durch-neanderfunk/"
+    }
+  ],
   "api": "0.5.4"
 }
