@@ -26,7 +26,7 @@
       "Free internet access",
       "Local services and content"
     ],
-    "lastchange": "2026-12-09T07:17:11+01:00",
+    "lastchange": "2026-12-09T07:40:05+01:00",
     "message": "Freies WLAN ohne Anmeldung, ohne Werbung, ehrenamtlich betrieben."
   },
   "feeds": [
@@ -291,9 +291,9 @@
       "description": "Förderverein ins Vereinsregister eingetragen"
     },
     {
-      "timestamp": "2018-05-01",
+      "timestamp": "2018-06-08",
       "category": "outreach",
-      "description": "Dabei bei der Fichtenfunk Community Conference in Altena",
+      "description": "3. Fichtenfunk Community Conference in Altena, gemeinsam mit SiWi-Mark e.V. ausgerichtet",
       "url": "https://neanderfunk.de/fcc2018/"
     },
     {
