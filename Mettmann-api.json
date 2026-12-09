@@ -26,7 +26,7 @@
       "Free internet access",
       "Local services and content"
     ],
-    "lastchange": "2026-12-09T01:56:54+01:00",
+    "lastchange": "2026-12-09T07:17:11+01:00",
     "message": "Freies WLAN ohne Anmeldung, ohne Werbung, ehrenamtlich betrieben."
   },
   "feeds": [
@@ -269,6 +269,12 @@
       "url": "https://neanderfunk.de/mettmann/"
     },
     {
+      "timestamp": "2013-01-01",
+      "category": "organization",
+      "description": "Freifunkzelle Mettmann im Freifunk Rheinland e.V.",
+      "url": "https://neanderfunk.de/mettmann/"
+    },
+    {
       "timestamp": "2017-10-07",
       "category": "organization",
       "description": "Elf Freifunker*innen gründen den Förderverein Freifunk im Neanderland e.V.",
@@ -283,6 +289,12 @@
       "timestamp": "2018-03-01",
       "category": "organization",
       "description": "Förderverein ins Vereinsregister eingetragen"
+    },
+    {
+      "timestamp": "2018-05-01",
+      "category": "outreach",
+      "description": "Dabei bei der Fichtenfunk Community Conference in Altena",
+      "url": "https://neanderfunk.de/fcc2018/"
     },
     {
       "timestamp": "2018-12-27",
@@ -307,10 +319,22 @@
       "url": "https://neanderfunk.de/freifunk-hilft/"
     },
     {
+      "timestamp": "2020-07-01",
+      "category": "outreach",
+      "description": "Senioren- und Pflegezentrum St. Elisabeth in Mettmann bekommt Freifunk",
+      "url": "https://neanderfunk.de/aber-bitte-mit-wlan/"
+    },
+    {
       "timestamp": "2020-08-01",
       "category": "technical",
       "description": "Server ziehen um, Bandbreite steigt von knapp 150 Mbit/s auf rund 2,5 Gbit/s",
       "url": "https://neanderfunk.de/grundsanierung-im-maschinenraum-und-firmware-updates/"
+    },
+    {
+      "timestamp": "2021-02-05",
+      "category": "organization",
+      "description": "Förderverein als gemeinnützig anerkannt, rückwirkend zum 01.01.2021",
+      "url": "https://neanderfunk.de/foerderverein/"
     },
     {
       "timestamp": "2021-06-05",
@@ -335,6 +359,12 @@
       "category": "technical",
       "description": "mitfunken.freifunk.space zeigt alle aktiven Freifunk-Communities in der Nähe",
       "url": "https://neanderfunk.de/mitfunken-welche-freifunk-community-ist-in-deiner-naehe/"
+    },
+    {
+      "timestamp": "2026-10-24",
+      "category": "technical",
+      "description": "Suchhilfe router.neanderfunk.de: Router nach technischen Daten finden",
+      "url": "https://neanderfunk.de/welcher-router-fuer-freifunk-unsere-neue-suchhilfe/"
     },
     {
       "timestamp": "2026-10-28",

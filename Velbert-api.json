@@ -25,7 +25,7 @@
       "Free internet access",
       "Local services and content"
     ],
-    "lastchange": "2026-12-09T01:56:54+01:00",
+    "lastchange": "2026-12-09T07:17:11+01:00",
     "message": "Freies WLAN ohne Anmeldung, ohne Werbung, ehrenamtlich betrieben."
   },
   "socialprojects": {
@@ -200,6 +200,12 @@
       "category": "outreach",
       "description": "Velbert: Freifunk am ZOB über das Landesprojekt 100xWLAN, in zehn Tagen knapp 200 GB",
       "url": "https://neanderfunk.de/freifunk-installation-am-finanzamt-zob-in-velbert/"
+    },
+    {
+      "timestamp": "2020-01-26",
+      "category": "outreach",
+      "description": "Freifunk für die Vesperkirche Niederberg in der Velberter Apostelkirche",
+      "url": "https://neanderfunk.de/vesperkirche/"
     },
     {
       "timestamp": "2023-12-21",
