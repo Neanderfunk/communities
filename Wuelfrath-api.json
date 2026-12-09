@@ -41,7 +41,7 @@
       "Free internet access",
       "Local services and content"
     ],
-    "lastchange": "2026-12-09T01:56:54+01:00",
+    "lastchange": "2026-12-09T08:00:02+01:00",
     "message": "Freies WLAN ohne Anmeldung, ohne Werbung, ehrenamtlich betrieben."
   },
   "socialprojects": {
@@ -190,8 +190,8 @@
     },
     {
       "serviceName": "pretalx",
-      "serviceDescription": "Call for Papers und Fahrpläne für Veranstaltungen",
-      "externalUri": "https://pretalx.freifunk.space/orga/"
+      "serviceDescription": "Call for Papers und Fahrpläne, Liste der bisherigen Veranstaltungen",
+      "externalUri": "https://pretalx2021.freifunk.space/"
     },
     {
       "serviceName": "OpenTrafficMap",
@@ -200,7 +200,7 @@
     },
     {
       "serviceName": "IoT",
-      "serviceDescription": "IoT-Plattform (Grafana, InfluxDB, Node-RED, MQTT)",
+      "serviceDescription": "IoT-Messdaten (Grafana)",
       "externalUri": "https://grafana.iot.ffnef.de/"
     }
   ],
