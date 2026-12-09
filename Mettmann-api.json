@@ -26,7 +26,7 @@
       "Free internet access",
       "Local services and content"
     ],
-    "lastchange": "2026-12-09T08:00:02+01:00",
+    "lastchange": "2026-12-09T08:12:54+01:00",
     "message": "Freies WLAN ohne Anmeldung, ohne Werbung, ehrenamtlich betrieben."
   },
   "feeds": [
@@ -308,6 +308,11 @@
       "url": "https://neanderfunk.de/update-aus-dem-maschinenraum-neue-firmware-version/"
     },
     {
+      "timestamp": "2019-06-07",
+      "category": "outreach",
+      "description": "4. Fichtenfunk Community Conference in Altena, mitorganisiert von Vereinsmitgliedern"
+    },
+    {
       "timestamp": "2019-12-27",
       "category": "outreach",
       "description": "Mitwirkung beim 36C3 in Leipzig"
@@ -343,6 +348,11 @@
       "url": "https://neanderfunk.de/virtuelle-jhv-der-freifunker-im-kreis/"
     },
     {
+      "timestamp": "2021-11-22",
+      "category": "milestone",
+      "description": "Videostreaming-Technik aus einer Förderung des Landes NRW, erster Einsatz für die r3s.nrw-Bühne beim rC3 NOWHERE"
+    },
+    {
       "timestamp": "2022-03-19",
       "category": "technical",
       "description": "LoRaWAN-Pegelsensoren an Düssel, Deilbach und Hardenberger Bach",
@@ -371,6 +381,12 @@
       "category": "technical",
       "description": "Gluon 2025.1 per Auto-Update auf dem Großteil der Router",
       "url": "https://neanderfunk.de/gluon-2025-1-3-neue-firmware-fuer-freifunk-router/"
+    },
+    {
+      "timestamp": "2026-11-01",
+      "category": "technical",
+      "description": "Zweites Standbein: eigener Supernode bei Freie Netze Südhessen, der Weg ins Internet hängt nicht mehr nur am Freifunk Rheinland",
+      "url": "https://neanderfunk.de/update-fuer-unsere-aeltesten-router-neues-batman-adv-und-ein-zweites-standbein/"
     },
     {
       "timestamp": "2026-11-06",
