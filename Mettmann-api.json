@@ -1,18 +1,20 @@
 {
   "name": "Neanderfunk",
-  "url": "https://neanderfunk.de",
+  "url": "https://neanderfunk.de/",
   "location": {
     "city": "Mettmann",
     "country": "DE",
     "geoCode": {
       "lat": 51.2558,
       "lon": 6.9705
-    }
+    },
+    "state": "DE-NW"
   },
   "contact": {
     "email": "mettmann@neanderfunk.de",
     "phone": "+49 156 78529460",
-    "mastodon": "https://nrw.social/@neanderfunk"
+    "mastodon": "https://nrw.social/@neanderfunk",
+    "matrix": "https://matrix.to/#/#freifunk:neanderfunk.de"
   },
   "metacommunity": "Neanderfunk",
   "state": {
@@ -21,9 +23,11 @@
       "infrastructure/backbone",
       "Public Free Wifi",
       "Social Community Building",
-      "Free internet access"
+      "Free internet access",
+      "Local services and content"
     ],
-    "lastchange": "2026-11-04T21:57:17+01:00"
+    "lastchange": "2026-12-09T01:50:57+01:00",
+    "message": "Freies WLAN ohne Anmeldung, ohne Werbung, ehrenamtlich betrieben."
   },
   "feeds": [
     {
@@ -37,6 +41,12 @@
       "category": "ics",
       "type": "ICS",
       "url": "https://cloud.neanderfunk.de/remote.php/dav/public-calendars/Tm5rgRiD8osBeoZT/?export"
+    },
+    {
+      "name": "Neanderfunk-Blog Mettmann",
+      "category": "blog",
+      "type": "RSS",
+      "url": "https://neanderfunk.de/category/mettmann/feed/"
     }
   ],
   "nodeMaps": [
@@ -57,15 +67,17 @@
       "street": "Kirschbaumstr. 16",
       "zip": "42489",
       "city": "Wülfrath",
-      "url": "https://www.neanderfunk.de",
+      "url": "https://neanderfunk.de/",
       "email": "vorstand@neanderfunk.de"
     }
   },
   "techDetails": {
     "firmware": {
       "name": "Gluon",
-      "url": "https://routersoftware.ffnef.de/firmware/",
-      "docs": "https://github.com/eulenfunk/firmware/"
+      "url": "https://routersoftware.neanderfunk.de/",
+      "docs": "https://router.neanderfunk.de/anleitungen/",
+      "vpnaccess": "automatic",
+      "techrestrictions": "Aktuelle Firmware: Gluon 2025.1 (OpenWrt 24.10), braucht mindestens 8 MB Flash und 64 MB RAM. Ältere Geräte mit 4 MB Flash / 32 MB RAM bleiben auf Gluon 2021.1 und bekommen dort weiter Updates."
     },
     "routing": [
       "batman-adv"
@@ -74,7 +86,135 @@
       "manual",
       "autoupdate"
     ],
-    "legals": []
+    "legals": [
+      "vpnnational"
+    ],
+    "dns": [
+      {
+        "domainname": "neanderfunk.de",
+        "nameserver": [
+          "ns1.nadeshda.net",
+          "ns2.nadeshda.org",
+          "ns3.nadeshda.de"
+        ]
+      },
+      {
+        "domainname": "ffnef.de",
+        "nameserver": [
+          "ns1.nadeshda.net",
+          "ns2.nadeshda.org",
+          "ns3.nadeshda.de"
+        ]
+      }
+    ],
+    "networks": {
+      "ipv6": [
+        {
+          "network": "2a03:2260:100c::/48"
+        },
+        {
+          "network": "2a03:2260:122::/48"
+        },
+        {
+          "network": "2a03:2260:300e::/48"
+        },
+        {
+          "network": "2a03:2260:3011::/48"
+        },
+        {
+          "network": "2a13:fcc0:2f00::/48"
+        },
+        {
+          "network": "fd66:666e:6566::/48"
+        }
+      ],
+      "ipv4": [
+        {
+          "network": "10.2.0.0/16"
+        },
+        {
+          "network": "10.11.0.0/16"
+        },
+        {
+          "network": "10.14.0.0/16"
+        },
+        {
+          "network": "10.18.0.0/16"
+        },
+        {
+          "network": "10.19.0.0/16"
+        },
+        {
+          "network": "10.20.0.0/16"
+        },
+        {
+          "network": "10.21.0.0/16"
+        },
+        {
+          "network": "10.25.0.0/16"
+        },
+        {
+          "network": "10.26.0.0/16"
+        },
+        {
+          "network": "10.27.0.0/16"
+        },
+        {
+          "network": "10.28.0.0/16"
+        },
+        {
+          "network": "10.29.0.0/16"
+        },
+        {
+          "network": "10.31.0.0/16"
+        },
+        {
+          "network": "10.32.0.0/16"
+        },
+        {
+          "network": "10.33.0.0/16"
+        },
+        {
+          "network": "10.34.0.0/16"
+        },
+        {
+          "network": "10.35.0.0/16"
+        },
+        {
+          "network": "10.36.0.0/16"
+        }
+      ]
+    }
+  },
+  "services": [
+    {
+      "serviceName": "Karte",
+      "serviceDescription": "Knotenkarte (meshviewer)",
+      "externalUri": "https://karte.neanderfunk.de/"
+    },
+    {
+      "serviceName": "Firmware",
+      "serviceDescription": "Firmware-Downloads für Gluon-Router",
+      "externalUri": "https://firmware.neanderfunk.de/"
+    },
+    {
+      "serviceName": "Routerwahl",
+      "serviceDescription": "Router suchen und passende Firmware finden",
+      "externalUri": "https://router.neanderfunk.de/"
+    },
+    {
+      "serviceName": "Mitfunken",
+      "serviceDescription": "Welche Freifunk-Community ist in deiner Nähe?",
+      "externalUri": "https://mitfunken.freifunk.space/"
+    },
+    {
+      "serviceName": "Neandergebastel",
+      "serviceDescription": "Wöchentliches Online-Treffen, dienstags 20:30 Uhr (Jitsi bei Freifunk München)",
+      "externalUri": "https://meet.ffmuc.net/Neandergebastel"
+    }
+  ],
+  "privacy": {
+    "policyurl": "https://neanderfunk.de/datenschutzerklaerung/"
   },
   "timeline": [
     {
