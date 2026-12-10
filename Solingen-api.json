@@ -189,6 +189,12 @@
       "category": "organization",
       "description": "Solingen: Kooperation mit der Stadt, Neanderfunk betreut das Freifunk-Netz",
       "url": "https://neanderfunk.de/neuer-schwung-fuer-solingens-freifunk-netz-betreuung-durch-neanderfunk/"
+    },
+    {
+      "timestamp": "2024-04-26",
+      "category": "outreach",
+      "description": "Neanderfunk in der WDR Lokalzeit Bergisches Land",
+      "url": "https://nrw.social/@neanderfunk/112338381226663439"
     }
   ],
   "api": "0.5.4"

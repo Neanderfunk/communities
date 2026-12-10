@@ -271,7 +271,7 @@
     {
       "timestamp": "2013-01-01",
       "category": "organization",
-      "description": "Freifunkzelle Mettmann im Freifunk Rheinland e.V.",
+      "description": "2013: Freifunkzelle Mettmann im Freifunk Rheinland e.V.",
       "url": "https://neanderfunk.de/mettmann/"
     },
     {
@@ -324,6 +324,18 @@
       "url": "https://neanderfunk.de/freifunk-hilft/"
     },
     {
+      "timestamp": "2020-03-19",
+      "category": "other",
+      "description": "Treffen nur noch online per Video",
+      "url": "https://neanderfunk.de/online-treffen-virtuell-sozialkontakte-pflegen/"
+    },
+    {
+      "timestamp": "2020-06-09",
+      "category": "outreach",
+      "description": "Neanderfunk zu Gast bei Freifunk Radio",
+      "url": "https://neanderfunk.de/neanderfunk-bei-freifunk-radio/"
+    },
+    {
       "timestamp": "2020-07-01",
       "category": "outreach",
       "description": "Senioren- und Pflegezentrum St. Elisabeth in Mettmann bekommt Freifunk",
@@ -349,7 +361,7 @@
     },
     {
       "timestamp": "2021-11-22",
-      "category": "milestone",
+      "category": "technical",
       "description": "Videostreaming-Technik aus einer Förderung des Landes NRW, erster Einsatz für die r3s.nrw-Bühne beim rC3 NOWHERE"
     },
     {
@@ -399,6 +411,12 @@
       "category": "technical",
       "description": "Neue Karte unter karte.neanderfunk.de; die alte Karte lief seit 2015",
       "url": "https://nrw.social/@neanderfunk/117573189276828869"
+    },
+    {
+      "timestamp": "2026-12-08",
+      "category": "technical",
+      "description": "Router vergeben die Adressen für Endgeräte jetzt selbst (ddhcpd), Handys sind schneller online",
+      "url": "https://neanderfunk.de/schneller-online-im-freifunk-der-router-vergibt-die-adressen-jetzt-selbst/"
     }
   ],
   "api": "0.5.4"

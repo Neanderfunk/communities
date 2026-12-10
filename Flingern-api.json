@@ -204,7 +204,7 @@
     {
       "timestamp": "2015-01-01",
       "category": "outreach",
-      "description": "Beginn der Arbeit in Düsseldorfer Unterkünften für Geflüchtete"
+      "description": "Im Lauf des Jahres 2015: Beginn der Arbeit in Düsseldorfer Unterkünften für Geflüchtete"
     },
     {
       "timestamp": "2015-12-01",
@@ -222,15 +222,15 @@
       "description": "Düsseldorf: Ende 2016 haben sieben Unterkünfte für Geflüchtete Freifunk"
     },
     {
-      "timestamp": "2021-01-01",
-      "category": "outreach",
-      "description": "Düsseldorf: drei weitere Unterkünfte bekommen Freifunk"
-    },
-    {
       "timestamp": "2021-06-08",
       "category": "outreach",
       "description": "Der Düsseldorfer Oberbürgermeister lädt die Vereinsmitglieder ein",
       "url": "https://neanderfunk.de/virtuelle-jhv-der-freifunker-im-kreis/"
+    },
+    {
+      "timestamp": "2021-08-01",
+      "category": "outreach",
+      "description": "Düsseldorf: von August bis November 2021 bekommen drei weitere Unterkünfte für Geflüchtete Freifunk"
     },
     {
       "timestamp": "2023-03-11",

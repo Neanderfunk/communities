@@ -182,6 +182,11 @@
   },
   "timeline": [
     {
+      "timestamp": "2024-12-02",
+      "category": "milestone",
+      "description": "Rheinisch-Bergischer Kreis: über 100 Router auf der neuen Infrastruktur"
+    },
+    {
       "timestamp": "2024-12-10",
       "category": "lifecycle",
       "description": "Neustart in Radevormwald: Neanderfunk übernimmt Betreuung und Ausbau",

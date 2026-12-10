@@ -211,7 +211,7 @@
     {
       "timestamp": "2016-01-01",
       "category": "outreach",
-      "description": "Die Stadt Wülfrath fragt freies WLAN für die Unterkünfte für Geflüchtete an",
+      "description": "2016: Die Stadt Wülfrath fragt freies WLAN für die Unterkünfte für Geflüchtete an",
       "url": "https://neanderfunk.de/wuelfrath/"
     },
     {
@@ -227,8 +227,14 @@
     },
     {
       "timestamp": "2020-10-30",
-      "category": "milestone",
+      "category": "other",
       "description": "Förderzusage des Landes NRW für den Hackspace im WIR-Haus: Elektrowerkstatt, Lasercutter, 3D-Druck, Medienlab"
+    },
+    {
+      "timestamp": "2021-06-01",
+      "category": "outreach",
+      "description": "Im ersten Halbjahr 2021: Medienkompetenzpreis #LernraumNRW des Landes NRW für den Förderverein und die Wülfrather Ideen Räume (WIR e.V.)",
+      "url": "https://neanderfunk.de/virtuelle-jhv-der-freifunker-im-kreis/"
     },
     {
       "timestamp": "2022-04-15",
