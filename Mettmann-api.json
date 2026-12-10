@@ -365,10 +365,20 @@
       "description": "Videostreaming-Technik aus einer Förderung des Landes NRW, erster Einsatz für die r3s.nrw-Bühne beim rC3 NOWHERE"
     },
     {
+      "timestamp": "2021-12-31",
+      "category": "milestone",
+      "description": "Ende 2021: rund 770 Router im Netz"
+    },
+    {
       "timestamp": "2022-03-19",
       "category": "technical",
       "description": "LoRaWAN-Pegelsensoren an Düssel, Deilbach und Hardenberger Bach",
       "url": "https://neanderfunk.de/pegelmessung-mit-lorawan/"
+    },
+    {
+      "timestamp": "2022-12-31",
+      "category": "milestone",
+      "description": "Ende 2022: rund 900 Router im Netz"
     },
     {
       "timestamp": "2025-06-17",
