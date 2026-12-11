@@ -118,7 +118,7 @@
     },
     {
       "serviceName": "Routerwahl",
-      "serviceDescription": "Router suchen und passende Firmware finden, auch für andere Communities",
+      "serviceDescription": "Router nach technischen Daten finden, auch für andere Communities",
       "externalUri": "https://router.neanderfunk.de/"
     },
     {
