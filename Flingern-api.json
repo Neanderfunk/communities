@@ -237,6 +237,11 @@
       "description": "Unterkunft im Düsseldorfer Norden per Richtfunk angebunden: Funkgerät in einer Birke, über eine Bahnstrecke hinweg, über 400 Mbit/s"
     },
     {
+      "timestamp": "2016-04-23",
+      "category": "technical",
+      "description": "Eigene Supernodes für das Netz in Düsseldorf-Flingern: Bis dahin hatte Freifunk Wuppertal den Supernode gestellt, jetzt läuft alles auf selbst betriebenen Servern"
+    },
+    {
       "timestamp": "2016-05-16",
       "category": "technical",
       "description": "Das Mesh funkt jetzt mit 802.11s statt IBSS, auf 2.4 und 5 GHz",
