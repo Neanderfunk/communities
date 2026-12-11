@@ -375,6 +375,11 @@
       "description": "Ende 2021: rund 770 Router im Netz"
     },
     {
+      "timestamp": "2021-12-31",
+      "category": "other",
+      "description": "Ende 2021: Mit einer Freifunk-Förderung des Landes NRW schafft der Förderverein zwei eigene Server für ein Rechenzentrum in Düsseldorf an, als zweiten Weg ins Internet neben dem Freifunk Rheinland"
+    },
+    {
       "timestamp": "2022-03-19",
       "category": "technical",
       "description": "LoRaWAN-Pegelsensoren an Düssel, Deilbach und Hardenberger Bach",
