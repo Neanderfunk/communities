@@ -264,6 +264,11 @@
       "description": "Düsseldorf: von August bis November 2021 bekommen drei weitere Unterkünfte für Geflüchtete Freifunk"
     },
     {
+      "timestamp": "2022-03-01",
+      "category": "outreach",
+      "description": "Im Frühjahr 2022: Düsseldorf: eine Unterkunft für Geflüchtete aus der Ukraine bekommt Freifunk"
+    },
+    {
       "timestamp": "2023-03-11",
       "category": "milestone",
       "description": "Die zwölfte dauerhaft mit WLAN versorgte Unterkunft in Düsseldorf"
@@ -271,7 +276,7 @@
     {
       "timestamp": "2024-09-28",
       "category": "outreach",
-      "description": "Düsseldorf: weitere Unterkunft für Geflüchtete aus der Ukraine, auf Initiative der Stadt",
+      "description": "Düsseldorf: weitere Unterkünfte für Geflüchtete aus der Ukraine, auf Initiative der Stadt",
       "url": "https://nrw.social/@neanderfunk/113221033838613467"
     },
     {
