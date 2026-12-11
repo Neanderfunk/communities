@@ -438,6 +438,11 @@
       "category": "technical",
       "description": "Router vergeben die Adressen für Endgeräte jetzt selbst (ddhcpd), Handys sind schneller online",
       "url": "https://neanderfunk.de/schneller-online-im-freifunk-der-router-vergibt-die-adressen-jetzt-selbst/"
+    },
+    {
+      "timestamp": "2026-12-08",
+      "category": "technical",
+      "description": "Eine Firmware für alle Domänen: die Multi-Domain-Firmware ersetzt die Firmware je Domain, verteilt per Auto-Update"
     }
   ],
   "api": "0.5.4"
