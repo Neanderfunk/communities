@@ -115,6 +115,11 @@
       "externalUri": "https://karte.neanderfunk.de/"
     },
     {
+      "serviceName": "Routersoftware",
+      "serviceDescription": "Passende Freifunk-Firmware und Anleitung für den eigenen Router finden",
+      "externalUri": "https://routersoftware.neanderfunk.de/"
+    },
+    {
       "serviceName": "Firmware",
       "serviceDescription": "Firmware-Downloads für Gluon-Router",
       "externalUri": "https://firmware.neanderfunk.de/"
