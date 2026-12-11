@@ -336,6 +336,11 @@
       "url": "https://neanderfunk.de/neanderfunk-bei-freifunk-radio/"
     },
     {
+      "timestamp": "2020-06-12",
+      "category": "technical",
+      "description": "Zweiter Weg ins Internet neben dem Freifunk Rheinland: Tunnel zu Freifunk Nordwest"
+    },
+    {
       "timestamp": "2020-07-01",
       "category": "outreach",
       "description": "Senioren- und Pflegezentrum St. Elisabeth in Mettmann bekommt Freifunk",
@@ -407,7 +412,7 @@
     {
       "timestamp": "2026-11-01",
       "category": "technical",
-      "description": "Zweites Standbein: eigener Supernode bei Freie Netze Südhessen, der Weg ins Internet hängt nicht mehr nur am Freifunk Rheinland",
+      "description": "Wieder ein zweites Standbein: eigener Supernode bei Freie Netze Südhessen",
       "url": "https://neanderfunk.de/update-fuer-unsere-aeltesten-router-neues-batman-adv-und-ein-zweites-standbein/"
     },
     {

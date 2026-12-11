@@ -202,14 +202,39 @@
   },
   "timeline": [
     {
+      "timestamp": "2014-11-22",
+      "category": "technical",
+      "description": "Erste Freifunk-Dachinstallationen in Düsseldorf-Flingern: Richtfunk von Dach zu Dach, noch in der Sammeldomain des Freifunk Rheinland"
+    },
+    {
       "timestamp": "2015-01-01",
       "category": "outreach",
       "description": "Im Lauf des Jahres 2015: Beginn der Arbeit in Düsseldorfer Unterkünften für Geflüchtete"
     },
     {
+      "timestamp": "2015-08-09",
+      "category": "outreach",
+      "description": "Erste Containerunterkunft für Geflüchtete in Düsseldorf mit Freifunk-Mesh, Router auf den Containerdächern"
+    },
+    {
+      "timestamp": "2015-09-12",
+      "category": "lifecycle",
+      "description": "Eigene Domain und eigene Firmware für das Düsseldorfer Netz (damals ffdus): Router werden aus der Rheinland-Sammeldomain umgeflasht, die Karte läuft ab 11.09.2015"
+    },
+    {
       "timestamp": "2015-12-01",
       "category": "milestone",
       "description": "Düsseldorf: Ende 2015 haben drei Unterkünfte für Geflüchtete Freifunk"
+    },
+    {
+      "timestamp": "2016-02-01",
+      "category": "organization",
+      "description": "Spätestens Februar 2016: Zur Unterscheidung von der Düsseldorfer Community heißt das Netz jetzt Düsseldorf-Flingern"
+    },
+    {
+      "timestamp": "2016-03-13",
+      "category": "technical",
+      "description": "Unterkunft im Düsseldorfer Norden per Richtfunk angebunden: Funkgerät in einer Birke, über eine Bahnstrecke hinweg, über 400 Mbit/s"
     },
     {
       "timestamp": "2016-05-16",
