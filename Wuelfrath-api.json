@@ -145,12 +145,12 @@
     },
     {
       "serviceName": "Routerwahl",
-      "serviceDescription": "Router suchen und passende Firmware finden",
+      "serviceDescription": "Router suchen und passende Firmware finden, auch für andere Communities",
       "externalUri": "https://router.neanderfunk.de/"
     },
     {
       "serviceName": "Mitfunken",
-      "serviceDescription": "Welche Freifunk-Community ist in deiner Nähe?",
+      "serviceDescription": "Welche Freifunk-Community ist in deiner Nähe? Für alle Communities",
       "externalUri": "https://mitfunken.freifunk.space/"
     },
     {

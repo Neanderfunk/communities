@@ -199,12 +199,12 @@
     },
     {
       "serviceName": "Routerwahl",
-      "serviceDescription": "Router suchen und passende Firmware finden",
+      "serviceDescription": "Router suchen und passende Firmware finden, auch für andere Communities",
       "externalUri": "https://router.neanderfunk.de/"
     },
     {
       "serviceName": "Mitfunken",
-      "serviceDescription": "Welche Freifunk-Community ist in deiner Nähe?",
+      "serviceDescription": "Welche Freifunk-Community ist in deiner Nähe? Für alle Communities",
       "externalUri": "https://mitfunken.freifunk.space/"
     },
     {
@@ -435,7 +435,7 @@
     {
       "timestamp": "2026-11-07",
       "category": "technical",
-      "description": "Neue, selbst betriebene Karte unter karte.neanderfunk.de; die alte Karte lief seit 2015",
+      "description": "Neubau der Karte unter karte.neanderfunk.de, ohne die historischen Altlasten und deutlich flexibler; eine eigene Karte betreiben wir seit 2015",
       "url": "https://nrw.social/@neanderfunk/117573189276828869"
     },
     {
